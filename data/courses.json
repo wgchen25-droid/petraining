@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-23T18:04:18+00:00",
-  "last_successful_scan": "2026-11-23T18:04:18+00:00",
+  "generated_at": "2026-11-30T19:08:51+00:00",
+  "last_successful_scan": "2026-11-30T19:08:51+00:00",
   "courses": [
     {
       "id": "4c37adaa372b",
@@ -35,7 +35,7 @@
       "price_eur": null,
       "url": "https://www.etech-akademie.de/hochvolt-batterien-in-der-elektromobilitaet-kurs102008/",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -431,7 +431,7 @@
       "price_eur": null,
       "url": "https://www.etech-akademie.de/hochvolt-bordnetz-im-hybrid-und-elektrofahrzeug-kurs101002/",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -593,7 +593,7 @@
       "price_eur": 2950,
       "url": "https://biricha.com/workshops/in-person/st-digital-power-supply-and-pfc-design-workshop/",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "官方网页人工核实"
     },
     {
@@ -611,7 +611,7 @@
       "price_eur": 2950,
       "url": "https://biricha.com/workshops/in-person/hands-on-emc-debug-workshop/",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "官方网页人工核实"
     },
     {
@@ -647,7 +647,7 @@
       "price_eur": null,
       "url": "https://www.clusterle.de/veranstaltungen/schulungen-seminare/alle/alle-details/evt/mdl/ed/158/eyJtZjEiOnsibWx1MSI6Inx8fHx8fHwifSwiZWYyIjp7ImVsdTEiOiIxfGx1ZmVkaXRtZWRpYWxpYnJhcnl8TWVkaWFMaWJyYXJ5RXZlbnRMaXN0fE1lZGlhTGlicmFyeXxldmVudExpc3R8NTMxfDQ3Mzd8IiwiZXBjOSI6dHJ1ZX0sInJmMyI6eyJyb2FkbWFwTGlzdFVyaSI6Inx8fHx8fHwifSwiYmY0Ijp7ImJsdTEiOiJ8fHx8fHx8In0sImxkNSI6eyJsZHUxIjoifHx8fHx8fCJ9fQ==/?cHash=74e4f12c5b51610962c4f714613eefdf",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -701,7 +701,7 @@
       "price_eur": null,
       "url": "https://www.ecpe.org/events/workshops-tutorials/all/details/evt/mdl/ed/741/eyJtZjEiOnsibWx1MSI6Inx8fHx8fHwifSwiZWYyIjp7ImVsdTEiOiIxfGx1ZmVkaXRtZWRpYWxpYnJhcnl8TWVkaWFMaWJyYXJ5RXZlbnRMaXN0fE1lZGlhTGlicmFyeXxldmVudExpc3R8Mjg3fDIwMzd8IiwiZXBjOSI6dHJ1ZX0sInJmMyI6eyJyb2FkbWFwTGlzdFVyaSI6Inx8fHx8fHwifSwiYmY0Ijp7ImJsdTEiOiJ8fHx8fHx8In0sImxkNSI6eyJsZHUxIjoifHx8fHx8fCJ9fQ==/?cHash=f7677498617f10e52453193f82f67b88",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -737,7 +737,7 @@
       "price_eur": null,
       "url": "https://www.ecpe.org/events/workshops-tutorials/all/details/evt/mdl/ed/737/eyJtZjEiOnsibWx1MSI6Inx8fHx8fHwifSwiZWYyIjp7ImVsdTEiOiIxfGx1ZmVkaXRtZWRpYWxpYnJhcnl8TWVkaWFMaWJyYXJ5RXZlbnRMaXN0fE1lZGlhTGlicmFyeXxldmVudExpc3R8Mjg3fDIwMzd8IiwiZXBjOSI6dHJ1ZX0sInJmMyI6eyJyb2FkbWFwTGlzdFVyaSI6Inx8fHx8fHwifSwiYmY0Ijp7ImJsdTEiOiJ8fHx8fHx8In0sImxkNSI6eyJsZHUxIjoifHx8fHx8fCJ9fQ==/?cHash=fcefd7a7e75e7d9fdd890c3cc28d8eff",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -755,7 +755,7 @@
       "price_eur": null,
       "url": "https://www.ieee-pels.org/webinars/single-stage-ac-dc-power-conversion-for-high-density-ev-on-board-chargers-and-pv-microinverters/",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -791,7 +791,7 @@
       "price_eur": null,
       "url": "https://www.clusterle.de/veranstaltungen/schulungen-seminare/alle/alle-details/evt/mdl/ed/770/eyJtZjEiOnsibWx1MSI6Inx8fHx8fHwifSwiZWYyIjp7ImVsdTEiOiIxfGx1ZmVkaXRtZWRpYWxpYnJhcnl8TWVkaWFMaWJyYXJ5RXZlbnRMaXN0fE1lZGlhTGlicmFyeXxldmVudExpc3R8NTMxfDQ3Mzd8IiwiZXBjOSI6dHJ1ZX0sInJmMyI6eyJyb2FkbWFwTGlzdFVyaSI6Inx8fHx8fHwifSwiYmY0Ijp7ImJsdTEiOiJ8fHx8fHx8In0sImxkNSI6eyJsZHUxIjoifHx8fHx8fCJ9fQ==/?cHash=e10d38cd06e045064e02ce29c20d1d85",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -827,7 +827,7 @@
       "price_eur": null,
       "url": "https://www.ecpe.org/events/workshops-tutorials/all/details/evt/mdl/ed/756/eyJtZjEiOnsibWx1MSI6Inx8fHx8fHwifSwiZWYyIjp7ImVsdTEiOiIxfGx1ZmVkaXRtZWRpYWxpYnJhcnl8TWVkaWFMaWJyYXJ5RXZlbnRMaXN0fE1lZGlhTGlicmFyeXxldmVudExpc3R8Mjg3fDIwMzd8IiwiZXBjOSI6dHJ1ZX0sInJmMyI6eyJyb2FkbWFwTGlzdFVyaSI6Inx8fHx8fHwifSwiYmY0Ijp7ImJsdTEiOiJ8fHx8fHx8In0sImxkNSI6eyJsZHUxIjoifHx8fHx8fCJ9fQ==/?cHash=4c15177f3dbd4e31bc6df04ac9ce2104",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -845,7 +845,7 @@
       "price_eur": null,
       "url": "https://www.ieee-pels.org/webinars/a-review-of-power-distribution-architecture-solutions-for-servers-within-data-centers/",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -863,7 +863,25 @@
       "price_eur": null,
       "url": "https://www.ieee-pels.org/webinars/powering-possibilities-energy-access-as-a-driver-of-economic-and-climate-resilience/",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
+      "origin": "自动提取 · 官方网页"
+    },
+    {
+      "id": "5cf7ec62d116",
+      "source_id": "cluster",
+      "provider": "Cluster Leistungselektronik",
+      "title": "KI für LE: Einsatzmöglichkeiten von KI in der Leistungselektronik | Webinar wo? Online, Deutschland wann? 28/01/2027",
+      "start_date": "2027-01-28",
+      "end_date": "2027-01-28",
+      "city": "Online",
+      "country": "欧洲/全球",
+      "mode": "线上",
+      "category": "基础与设计",
+      "language": "待确认",
+      "price_eur": null,
+      "url": "https://www.clusterle.de/veranstaltungen/schulungen-seminare/alle/alle-details/evt/mdl/ed/788/eyJtZjEiOnsibWx1MSI6Inx8fHx8fHwifSwiZWYyIjp7ImVsdTEiOiIxfGx1ZmVkaXRtZWRpYWxpYnJhcnl8TWVkaWFMaWJyYXJ5RXZlbnRMaXN0fE1lZGlhTGlicmFyeXxldmVudExpc3R8NTMxfDQ3Mzd8IiwiZXBjOSI6dHJ1ZX0sInJmMyI6eyJyb2FkbWFwTGlzdFVyaSI6Inx8fHx8fHwifSwiYmY0Ijp7ImJsdTEiOiJ8fHx8fHx8In0sImxkNSI6eyJsZHUxIjoifHx8fHx8fCJ9fQ==/?cHash=cc13e9ebe67c0e84da9631e486db17c6",
+      "notes": "",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -881,7 +899,7 @@
       "price_eur": null,
       "url": "https://www.clusterle.de/veranstaltungen/schulungen-seminare/alle/alle-details/evt/mdl/ed/784/eyJtZjEiOnsibWx1MSI6Inx8fHx8fHwifSwiZWYyIjp7ImVsdTEiOiIxfGx1ZmVkaXRtZWRpYWxpYnJhcnl8TWVkaWFMaWJyYXJ5RXZlbnRMaXN0fE1lZGlhTGlicmFyeXxldmVudExpc3R8NTMxfDQ3Mzd8IiwiZXBjOSI6dHJ1ZX0sInJmMyI6eyJyb2FkbWFwTGlzdFVyaSI6Inx8fHx8fHwifSwiYmY0Ijp7ImJsdTEiOiJ8fHx8fHx8In0sImxkNSI6eyJsZHUxIjoifHx8fHx8fCJ9fQ==/?cHash=3f83314582e8c938de1b112292e19532",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -899,7 +917,7 @@
       "price_eur": null,
       "url": "https://www.etech-akademie.de/lagerstroeme-im-fokus-hochfrequenzeffekte-und-abhilfe-massnahme-fuer-moderne-antriebssysteme/",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -935,7 +953,7 @@
       "price_eur": null,
       "url": "https://www.clusterle.de/veranstaltungen/schulungen-seminare/alle/alle-details/evt/mdl/ed/767/eyJtZjEiOnsibWx1MSI6Inx8fHx8fHwifSwiZWYyIjp7ImVsdTEiOiIxfGx1ZmVkaXRtZWRpYWxpYnJhcnl8TWVkaWFMaWJyYXJ5RXZlbnRMaXN0fE1lZGlhTGlicmFyeXxldmVudExpc3R8NTMxfDQ3Mzd8IiwiZXBjOSI6dHJ1ZX0sInJmMyI6eyJyb2FkbWFwTGlzdFVyaSI6Inx8fHx8fHwifSwiYmY0Ijp7ImJsdTEiOiJ8fHx8fHx8In0sImxkNSI6eyJsZHUxIjoifHx8fHx8fCJ9fQ==/?cHash=ab57fc538d0dc4f4653a1e04c09d53c6",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -971,7 +989,7 @@
       "price_eur": null,
       "url": "https://www.ecpe.org/events/workshops-tutorials/all/details/evt/mdl/ed/767/eyJtZjEiOnsibWx1MSI6Inx8fHx8fHwifSwiZWYyIjp7ImVsdTEiOiIxfGx1ZmVkaXRtZWRpYWxpYnJhcnl8TWVkaWFMaWJyYXJ5RXZlbnRMaXN0fE1lZGlhTGlicmFyeXxldmVudExpc3R8Mjg3fDIwMzd8IiwiZXBjOSI6dHJ1ZX0sInJmMyI6eyJyb2FkbWFwTGlzdFVyaSI6Inx8fHx8fHwifSwiYmY0Ijp7ImJsdTEiOiJ8fHx8fHx8In0sImxkNSI6eyJsZHUxIjoifHx8fHx8fCJ9fQ==/?cHash=99d528299ccf872c171f7b0e23af5ade",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -989,7 +1007,7 @@
       "price_eur": null,
       "url": "https://www.ecpe.org/events/workshops-tutorials/all/details/evt/mdl/ed/786/eyJtZjEiOnsibWx1MSI6Inx8fHx8fHwifSwiZWYyIjp7ImVsdTEiOiIxfGx1ZmVkaXRtZWRpYWxpYnJhcnl8TWVkaWFMaWJyYXJ5RXZlbnRMaXN0fE1lZGlhTGlicmFyeXxldmVudExpc3R8Mjg3fDIwMzd8IiwiZXBjOSI6dHJ1ZX0sInJmMyI6eyJyb2FkbWFwTGlzdFVyaSI6Inx8fHx8fHwifSwiYmY0Ijp7ImJsdTEiOiJ8fHx8fHx8In0sImxkNSI6eyJsZHUxIjoifHx8fHx8fCJ9fQ==/?cHash=e7b346eb8b0492c588bfabfd85e4502e",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -1043,7 +1061,7 @@
       "price_eur": null,
       "url": "https://www.clusterle.de/veranstaltungen/schulungen-seminare/alle/alle-details/evt/mdl/ed/688/eyJtZjEiOnsibWx1MSI6Inx8fHx8fHwifSwiZWYyIjp7ImVsdTEiOiIxfGx1ZmVkaXRtZWRpYWxpYnJhcnl8TWVkaWFMaWJyYXJ5RXZlbnRMaXN0fE1lZGlhTGlicmFyeXxldmVudExpc3R8NTMxfDQ3Mzd8IiwiZXBjOSI6dHJ1ZX0sInJmMyI6eyJyb2FkbWFwTGlzdFVyaSI6Inx8fHx8fHwifSwiYmY0Ijp7ImJsdTEiOiJ8fHx8fHx8In0sImxkNSI6eyJsZHUxIjoifHx8fHx8fCJ9fQ==/?cHash=8373f55129aa95519a46b931bf54dca4",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -1065,6 +1083,42 @@
       "origin": "官方网页人工核实"
     },
     {
+      "id": "401bfe5de055",
+      "source_id": "cluster",
+      "provider": "Cluster Leistungselektronik",
+      "title": "Copper Surfaces in Power Electronics | ECPE/Cluster Tutorial wo? Frankfurt am Main, Deutschland wann? 09/03/2027 - 10/03/2027",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-10",
+      "city": "地点待确认",
+      "country": "德国",
+      "mode": "线下",
+      "category": "基础与设计",
+      "language": "待确认",
+      "price_eur": null,
+      "url": "https://www.clusterle.de/veranstaltungen/schulungen-seminare/alle/alle-details/evt/mdl/ed/783/eyJtZjEiOnsibWx1MSI6Inx8fHx8fHwifSwiZWYyIjp7ImVsdTEiOiIxfGx1ZmVkaXRtZWRpYWxpYnJhcnl8TWVkaWFMaWJyYXJ5RXZlbnRMaXN0fE1lZGlhTGlicmFyeXxldmVudExpc3R8NTMxfDQ3Mzd8IiwiZXBjOSI6dHJ1ZX0sInJmMyI6eyJyb2FkbWFwTGlzdFVyaSI6Inx8fHx8fHwifSwiYmY0Ijp7ImJsdTEiOiJ8fHx8fHx8In0sImxkNSI6eyJsZHUxIjoifHx8fHx8fCJ9fQ==/?cHash=bbf2dc3772886638ef75086a52c6532c",
+      "notes": "",
+      "verified_at": "2026-11-30",
+      "origin": "自动提取 · 官方网页"
+    },
+    {
+      "id": "3343e4a50169",
+      "source_id": "ecpe",
+      "provider": "ECPE",
+      "title": "Copper Surfaces in Power Electronics | ECPE/Cluster Tutorial where? Frankfurt am Main, Germany when? 09/03/2027 - 10/03/2027",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-10",
+      "city": "地点待确认",
+      "country": "德国",
+      "mode": "线下",
+      "category": "基础与设计",
+      "language": "英语",
+      "price_eur": null,
+      "url": "https://www.ecpe.org/events/workshops-tutorials/all/details/evt/mdl/ed/783/eyJtZjEiOnsibWx1MSI6Inx8fHx8fHwifSwiZWYyIjp7ImVsdTEiOiIxfGx1ZmVkaXRtZWRpYWxpYnJhcnl8TWVkaWFMaWJyYXJ5RXZlbnRMaXN0fE1lZGlhTGlicmFyeXxldmVudExpc3R8Mjg3fDIwMzd8IiwiZXBjOSI6dHJ1ZX0sInJmMyI6eyJyb2FkbWFwTGlzdFVyaSI6Inx8fHx8fHwifSwiYmY0Ijp7ImJsdTEiOiJ8fHx8fHx8In0sImxkNSI6eyJsZHUxIjoifHx8fHx8fCJ9fQ==/?cHash=f04ca58c8f96f04b82159b2644144c87",
+      "notes": "",
+      "verified_at": "2026-11-30",
+      "origin": "自动提取 · 官方网页"
+    },
+    {
       "id": "82ca9f393b42",
       "source_id": "etech",
       "provider": "Etech-Akademie",
@@ -1079,7 +1133,7 @@
       "price_eur": null,
       "url": "https://www.etech-akademie.de/grundwissen-der-elektromobilitat-kurs101012/",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -1097,7 +1151,7 @@
       "price_eur": null,
       "url": "https://www.etech-akademie.de/elektrotechnik-crashkurs/",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -1115,7 +1169,7 @@
       "price_eur": null,
       "url": "https://www.etech-akademie.de/grundlagen-der-leistungselektronik/",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "官方网页人工核实"
     },
     {
@@ -1133,7 +1187,7 @@
       "price_eur": null,
       "url": "https://www.etech-akademie.de/ladeinfrastruktur-planung-aufbau-und-betrieb-seminar-fortbildung-101015/",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -1155,6 +1209,24 @@
       "origin": "官方网页人工核实"
     },
     {
+      "id": "43cff117cda5",
+      "source_id": "biricha",
+      "provider": "Biricha Digital Power",
+      "title": "Digital Power Supply and PFC Design Workshop with STM32",
+      "start_date": "2027-04-13",
+      "end_date": "2027-04-16",
+      "city": "Munich",
+      "country": "德国",
+      "mode": "线下",
+      "category": "控制与仿真",
+      "language": "英语",
+      "price_eur": null,
+      "url": "https://biricha.com/workshops/in-person/st-digital-power-supply-and-pfc-design-workshop/",
+      "notes": "",
+      "verified_at": "2026-11-30",
+      "origin": "自动提取 · 官方网页"
+    },
+    {
       "id": "4a0df943667a",
       "source_id": "biricha",
       "provider": "Biricha Digital Power",
@@ -1169,7 +1241,7 @@
       "price_eur": 2950,
       "url": "https://biricha.com/workshops/in-person/hands-on-emc-debug-workshop/",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "官方网页人工核实"
     },
     {
@@ -1223,7 +1295,7 @@
       "price_eur": 2750,
       "url": "https://biricha.com/workshops/in-person/emc-filter-design-workshop/",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "官方网页人工核实"
     },
     {
@@ -1259,7 +1331,7 @@
       "price_eur": null,
       "url": "https://www.ecpe.org/events/workshops-tutorials/all/details/evt/mdl/ed/588/eyJtZjEiOnsibWx1MSI6Inx8fHx8fHwifSwiZWYyIjp7ImVsdTEiOiIxfGx1ZmVkaXRtZWRpYWxpYnJhcnl8TWVkaWFMaWJyYXJ5RXZlbnRMaXN0fE1lZGlhTGlicmFyeXxldmVudExpc3R8Mjg3fDIwMzd8IiwiZXBjOSI6dHJ1ZX0sInJmMyI6eyJyb2FkbWFwTGlzdFVyaSI6Inx8fHx8fHwifSwiYmY0Ijp7ImJsdTEiOiJ8fHx8fHx8In0sImxkNSI6eyJsZHUxIjoifHx8fHx8fCJ9fQ==/?cHash=ff1a87ab097013db50d5d49f818b457a",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -1295,7 +1367,7 @@
       "price_eur": null,
       "url": "https://www.clusterle.de/veranstaltungen/schulungen-seminare/alle/alle-details/evt/mdl/ed/689/eyJtZjEiOnsibWx1MSI6Inx8fHx8fHwifSwiZWYyIjp7ImVsdTEiOiIxfGx1ZmVkaXRtZWRpYWxpYnJhcnl8TWVkaWFMaWJyYXJ5RXZlbnRMaXN0fE1lZGlhTGlicmFyeXxldmVudExpc3R8NTMxfDQ3Mzd8IiwiZXBjOSI6dHJ1ZX0sInJmMyI6eyJyb2FkbWFwTGlzdFVyaSI6Inx8fHx8fHwifSwiYmY0Ijp7ImJsdTEiOiJ8fHx8fHx8In0sImxkNSI6eyJsZHUxIjoifHx8fHx8fCJ9fQ==/?cHash=89ed9b3a8808d47bb16b7b01ba17712a",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -1313,7 +1385,7 @@
       "price_eur": null,
       "url": "https://www.clusterle.de/veranstaltungen/schulungen-seminare/alle/alle-details/evt/mdl/ed/686/eyJtZjEiOnsibWx1MSI6Inx8fHx8fHwifSwiZWYyIjp7ImVsdTEiOiIxfGx1ZmVkaXRtZWRpYWxpYnJhcnl8TWVkaWFMaWJyYXJ5RXZlbnRMaXN0fE1lZGlhTGlicmFyeXxldmVudExpc3R8NTMxfDQ3Mzd8IiwiZXBjOSI6dHJ1ZX0sInJmMyI6eyJyb2FkbWFwTGlzdFVyaSI6Inx8fHx8fHwifSwiYmY0Ijp7ImJsdTEiOiJ8fHx8fHx8In0sImxkNSI6eyJsZHUxIjoifHx8fHx8fCJ9fQ==/?cHash=9affc402b6037db2e11e2f59c91d7c54",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -1331,7 +1403,7 @@
       "price_eur": null,
       "url": "https://biricha.com/workshops/in-person/in-person-psu-design-workshop/",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -1367,7 +1439,7 @@
       "price_eur": null,
       "url": "https://biricha.com/workshops/in-person/hands-on-emc-debug-workshop/",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -1403,7 +1475,7 @@
       "price_eur": null,
       "url": "https://www.clusterle.de/veranstaltungen/schulungen-seminare/alle/alle-details/evt/mdl/ed/780/eyJtZjEiOnsibWx1MSI6Inx8fHx8fHwifSwiZWYyIjp7ImVsdTEiOiIxfGx1ZmVkaXRtZWRpYWxpYnJhcnl8TWVkaWFMaWJyYXJ5RXZlbnRMaXN0fE1lZGlhTGlicmFyeXxldmVudExpc3R8NTMxfDQ3Mzd8IiwiZXBjOSI6dHJ1ZX0sInJmMyI6eyJyb2FkbWFwTGlzdFVyaSI6Inx8fHx8fHwifSwiYmY0Ijp7ImJsdTEiOiJ8fHx8fHx8In0sImxkNSI6eyJsZHUxIjoifHx8fHx8fCJ9fQ==/?cHash=0f46c822199250d991a61662ab510dbc",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -1475,7 +1547,7 @@
       "price_eur": null,
       "url": "https://biricha.com/workshops/in-person/power-supply-control-loop-design-workshop/",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -1511,7 +1583,7 @@
       "price_eur": null,
       "url": "https://biricha.com/workshops/in-person/emc-filter-design-workshop/",
       "notes": "",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-30",
       "origin": "自动提取 · 官方网页"
     },
     {
@@ -1536,79 +1608,79 @@
   "source_status": {
     "ecpe": {
       "status": "ok",
-      "last_checked": "2026-11-23T18:04:18+00:00",
+      "last_checked": "2026-11-30T19:08:51+00:00",
       "changed": true,
-      "new_courses": 0,
-      "last_changed": "2026-11-23T18:04:18+00:00",
-      "content_hash": "a23c03ed24a06326"
+      "new_courses": 1,
+      "last_changed": "2026-11-30T19:08:51+00:00",
+      "content_hash": "50e21f4a3f1cc29b"
     },
     "cluster": {
       "status": "ok",
-      "last_checked": "2026-11-23T18:04:18+00:00",
+      "last_checked": "2026-11-30T19:08:51+00:00",
       "changed": true,
-      "new_courses": 1,
-      "last_changed": "2026-11-23T18:04:18+00:00",
-      "content_hash": "c8fbe9335bf0bdc1"
+      "new_courses": 2,
+      "last_changed": "2026-11-30T19:08:51+00:00",
+      "content_hash": "642804d34aedd6ed"
     },
     "biricha": {
       "status": "ok",
-      "last_checked": "2026-11-23T18:04:18+00:00",
+      "last_checked": "2026-11-30T19:08:51+00:00",
       "changed": true,
-      "new_courses": 0,
-      "last_changed": "2026-11-23T18:04:18+00:00",
-      "content_hash": "ba636683035af688"
+      "new_courses": 1,
+      "last_changed": "2026-11-30T19:08:51+00:00",
+      "content_hash": "e30d6d94f94f71ce"
     },
     "pcim": {
       "status": "ok",
-      "last_checked": "2026-11-23T18:04:18+00:00",
+      "last_checked": "2026-11-30T19:08:51+00:00",
       "changed": true,
       "new_courses": 0,
-      "last_changed": "2026-11-23T18:04:18+00:00",
-      "content_hash": "3480ffa6d2f26079"
+      "last_changed": "2026-11-30T19:08:51+00:00",
+      "content_hash": "e1cfd15d66c7c028"
     },
     "hdt": {
       "status": "ok",
-      "last_checked": "2026-11-23T18:04:18+00:00",
-      "changed": true,
+      "last_checked": "2026-11-30T19:08:51+00:00",
+      "changed": false,
       "new_courses": 0,
       "last_changed": "2026-11-23T18:04:18+00:00",
       "content_hash": "53b87b7fafdacd13"
     },
     "tae": {
       "status": "ok",
-      "last_checked": "2026-11-23T18:04:18+00:00",
+      "last_checked": "2026-11-30T19:08:51+00:00",
       "changed": true,
       "new_courses": 0,
-      "last_changed": "2026-11-23T18:04:18+00:00",
-      "content_hash": "6bad1b0327cef054"
+      "last_changed": "2026-11-30T19:08:51+00:00",
+      "content_hash": "3d253e947aaff24c"
     },
     "etech": {
       "status": "ok",
-      "last_checked": "2026-11-23T18:04:18+00:00",
+      "last_checked": "2026-11-30T19:08:51+00:00",
       "changed": false,
-      "new_courses": 1,
+      "new_courses": 0,
       "last_changed": null,
       "content_hash": "9e3c38af3f37fdd5"
     },
     "kit": {
       "status": "ok",
-      "last_checked": "2026-11-23T18:04:18+00:00",
+      "last_checked": "2026-11-30T19:08:51+00:00",
       "changed": true,
       "new_courses": 0,
-      "last_changed": "2026-11-23T18:04:18+00:00",
-      "content_hash": "e6c8f7b264a289f8"
+      "last_changed": "2026-11-30T19:08:51+00:00",
+      "content_hash": "2f5d5268402133ec"
     },
     "fraunhofer-iee": {
       "status": "ok",
-      "last_checked": "2026-11-23T18:04:18+00:00",
+      "last_checked": "2026-11-30T19:08:51+00:00",
       "changed": true,
       "new_courses": 0,
-      "last_changed": "2026-11-23T18:04:18+00:00",
-      "content_hash": "51e2064f34f1a307"
+      "last_changed": "2026-11-30T19:08:51+00:00",
+      "content_hash": "902bb4ed3ea96bc8"
     },
     "wuerth": {
       "status": "blocked",
-      "last_checked": "2026-11-23T18:04:18+00:00",
+      "last_checked": "2026-11-30T19:08:51+00:00",
       "changed": false,
       "new_courses": 0,
       "last_changed": null,
@@ -1616,15 +1688,15 @@
     },
     "infineon": {
       "status": "ok",
-      "last_checked": "2026-11-23T18:04:18+00:00",
+      "last_checked": "2026-11-30T19:08:51+00:00",
       "changed": true,
       "new_courses": 0,
-      "last_changed": "2026-11-23T18:04:18+00:00",
-      "content_hash": "9694a361444bcfc0"
+      "last_changed": "2026-11-30T19:08:51+00:00",
+      "content_hash": "3d4da82dccb56555"
     },
     "semikron": {
       "status": "ok",
-      "last_checked": "2026-11-23T18:04:18+00:00",
+      "last_checked": "2026-11-30T19:08:51+00:00",
       "changed": false,
       "new_courses": 0,
       "last_changed": "2026-11-02T15:47:52+00:00",
@@ -1632,7 +1704,7 @@
     },
     "plexim": {
       "status": "ok",
-      "last_checked": "2026-11-23T18:04:18+00:00",
+      "last_checked": "2026-11-30T19:08:51+00:00",
       "changed": false,
       "new_courses": 0,
       "last_changed": "2026-11-16T15:42:36+00:00",
@@ -1640,43 +1712,43 @@
     },
     "ti": {
       "status": "ok",
-      "last_checked": "2026-11-23T18:04:18+00:00",
+      "last_checked": "2026-11-30T19:08:51+00:00",
       "changed": false,
       "new_courses": 0,
       "last_changed": "2026-11-09T16:15:31+00:00",
       "content_hash": "a7b9eed3f6e21813"
     },
     "st": {
-      "status": "error",
-      "last_checked": "2026-11-23T18:04:18+00:00",
+      "status": "ok",
+      "last_checked": "2026-11-30T19:08:51+00:00",
       "changed": false,
       "new_courses": 0,
       "last_changed": null,
-      "content_hash": null
+      "content_hash": "aef466dfe920e10f"
     },
     "ieee": {
       "status": "ok",
-      "last_checked": "2026-11-23T18:04:18+00:00",
+      "last_checked": "2026-11-30T19:08:51+00:00",
       "changed": true,
-      "new_courses": 2,
-      "last_changed": "2026-11-23T18:04:18+00:00",
-      "content_hash": "819c82ccdcd2c4cf"
+      "new_courses": 0,
+      "last_changed": "2026-11-30T19:08:51+00:00",
+      "content_hash": "55714c473bf82c34"
     },
     "rohde": {
       "status": "ok",
-      "last_checked": "2026-11-23T18:04:18+00:00",
+      "last_checked": "2026-11-30T19:08:51+00:00",
       "changed": true,
       "new_courses": 0,
-      "last_changed": "2026-11-23T18:04:18+00:00",
-      "content_hash": "002f194aebc89e79"
+      "last_changed": "2026-11-30T19:08:51+00:00",
+      "content_hash": "ce69e2d86bd3f0cd"
     },
     "fraunhofer-izm": {
       "status": "ok",
-      "last_checked": "2026-11-23T18:04:18+00:00",
+      "last_checked": "2026-11-30T19:08:51+00:00",
       "changed": true,
       "new_courses": 0,
-      "last_changed": "2026-11-23T18:04:18+00:00",
-      "content_hash": "460586e7ae34307c"
+      "last_changed": "2026-11-30T19:08:51+00:00",
+      "content_hash": "053c803fd5caed58"
     }
   },
   "total_sources": 18
